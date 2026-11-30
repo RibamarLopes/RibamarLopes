@@ -1,6 +1,6 @@
 ## Bem vindos! 👋
 
-😎 Olá, me chamo Ribamar Lopes.
+😎 Olá, me chamo José Ribamar Lopes Neto.
 
 💬 Graduado em Licenciatura em Química e estudante de Analise e Desenvolvimento de Sistemas.
 
